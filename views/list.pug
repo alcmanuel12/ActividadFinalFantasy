@@ -1,0 +1,13 @@
+doctype html
+html
+    head
+        title= title
+    body
+    h1 Character list
+    if characters.length === 0
+        p There are no characters
+    else
+        ul
+        each char in characters
+            li #{char.name} - #{char.job} - Level #{char.level}
+    a(href='/new') New character
