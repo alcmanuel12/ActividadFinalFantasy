@@ -1,8 +1,6 @@
-doctype html
-html
-    head
-        title= title
-    body
+extends layout
+
+block content
     h1 Character list
     if characters.length === 0
         p There are no characters

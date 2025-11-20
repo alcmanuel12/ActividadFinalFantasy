@@ -5,7 +5,7 @@ app.set("view engine", "pug");
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
-// "Base de datos" simulada (array en memoria)
+
 let characters = [
     { id: 1, name: "Cloud Strife", job: "Soldier", weapon: "Buster sword", level: 25 },
     { id: 2, name: "Tifa Lockhart", job: "Fighter", weapon: "Leather gloves", level: 22 },
@@ -24,12 +24,12 @@ app.get("/list", (req, res) => {
     res.render("list", { title: "Character list", characters: characters });
 });
 
-// Crear personaje nuevo, mostrar formulario
+// Crear personaje nuevo mostrar formulario
 app.get("/new", (req, res) => {
     res.render("new", { title: "New character" });
 });
 
-// Guardar personaje nuevo (sin validaciones)
+// Guardar personaje nuevo
 app.post("/new", (req, res) => {
     let nuevo = {
         id: Number(req.body.id),
@@ -42,7 +42,7 @@ app.post("/new", (req, res) => {
     res.redirect("/list");
 });
 
-// --- API REST ---
+
 
 // Todos los personajes
 app.get("/characters", (req, res) => {

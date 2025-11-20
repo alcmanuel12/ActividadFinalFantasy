@@ -1,0 +1,83 @@
+{
+	"info": {
+		"_postman_id": "8109a386-fc3f-4ad6-8164-fe521d388c55",
+		"name": "Final_Fantasy_MAP",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48709276",
+		"_collection_link": "https://alcmanuel12-2160042.postman.co/workspace/Manuel-Alc%C3%A1ntara-Pelicano's-Wor~72fa7563-0b18-4f02-8c2e-ea70580f5d1b/collection/48709276-8109a386-fc3f-4ad6-8164-fe521d388c55?action=share&source=collection_link&creator=48709276"
+	},
+	"item": [
+		{
+			"name": "GET_characters",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "GET_charactersID_1",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "GET_charactersID_2",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "POST_characters1",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "POST_characters2",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "PUT_characters1",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "PUT_characters2",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "DELETE_characters1",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "DELETE_characters2",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}

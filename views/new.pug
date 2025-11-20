@@ -1,8 +1,6 @@
-doctype html
-html
-    head
-    title= title
-    body
+extends layout
+
+block content
     h1 New character
     form(action='/new', method='POST')
         label(for='id') ID:
